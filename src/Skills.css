@@ -1,0 +1,125 @@
+.skills-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 90px 8%;
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #020617
+  );
+  overflow: hidden;
+}
+
+/* BLOBS */
+.skills-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.blob-left {
+  width: 420px;
+  height: 420px;
+  background: #2ec4b6;
+  top: 20%;
+  left: -150px;
+}
+
+.blob-right {
+  width: 480px;
+  height: 480px;
+  background: #38bdf8;
+  bottom: -200px;
+  right: -180px;
+}
+
+/* CONTAINER */
+.skills-container {
+  max-width: 1300px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* TITLE */
+.skills-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.skills-title h2 {
+  font-size: 2.6rem;
+  color: #e5e7eb;
+  font-weight: 700;
+}
+
+.skills-title span {
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #2ec4b6, #38bdf8);
+  margin: 12px auto;
+  border-radius: 6px;
+}
+
+.skills-title h3 {
+  margin-top: 18px;
+  font-size: 1.6rem;
+  color: #2ec4b6;
+  font-weight: 600;
+}
+
+/* GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.skill-card {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.05)
+  );
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.skill-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 25px 60px rgba(46, 196, 182, 0.45);
+}
+
+.skill-card img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+.skill-card p {
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .skills-section {
+    padding: 80px 6%;
+  }
+
+  .skills-title h3 {
+    font-size: 1.4rem;
+  }
+}

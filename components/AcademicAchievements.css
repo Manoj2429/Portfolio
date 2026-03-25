@@ -1,0 +1,198 @@
+/* SECTION BACKGROUND */
+.achievements-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 90px 8%;
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #020617
+  );
+  overflow: hidden;
+}
+
+/* BLOBS */
+.ach-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.ach-blob.blob-left {
+  width: 380px;
+  height: 380px;
+  background: #2ec4b6;
+  top: 30%;
+  left: -160px;
+}
+
+.ach-blob.blob-right {
+  width: 420px;
+  height: 420px;
+  background: #38bdf8;
+  bottom: -200px;
+  right: -180px;
+}
+
+/* CONTAINER */
+.ach-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* TITLE */
+.ach-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.ach-title h2 {
+  font-size: 2.6rem;
+  color: #e5e7eb;
+  font-weight: 700;
+}
+
+.ach-title h2 span {
+  color: #2ec4b6;
+}
+
+.ach-title .underline {
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #2ec4b6, #38bdf8);
+  margin: 14px auto 0;
+  border-radius: 6px;
+}
+
+/* LIST */
+.ach-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* CARD */
+.ach-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 28px 32px;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  position: relative;
+  isolation: isolate;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.ach-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(46, 196, 182, 0.55),
+    rgba(56, 189, 248, 0.55)
+  );
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.35s ease;
+}
+
+.ach-card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 25px 60px rgba(46, 196, 182, 0.35),
+    0 10px 25px rgba(0, 0, 0, 0.25);
+  border-color: rgba(46, 196, 182, 0.55);
+}
+
+.ach-card:hover::before {
+  opacity: 1;
+}
+
+.ach-card:hover .ach-icon {
+  transform: translateY(-2px) rotate(-4deg);
+}
+
+.ach-card:hover .ach-year {
+  transform: translateY(-2px);
+}
+
+/* ICON */
+.ach-icon {
+  font-size: 1.8rem;
+  margin-top: 4px;
+  transition: transform 0.35s ease;
+}
+
+/* CONTENT */
+.ach-content h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.ach-content p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.ach-content ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+
+.ach-content ul li {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+/* YEAR BADGE */
+.ach-year {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  background: #f3f4f6;
+  color: #374151;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .achievements-section {
+    padding: 80px 6%;
+  }
+
+  .ach-card {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .ach-year {
+    position: static;
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+
+  .ach-title h2 {
+    font-size: 2.2rem;
+  }
+}

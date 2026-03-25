@@ -1,0 +1,47 @@
+:root {
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --section-bg: #f8fafc;
+  --section-pad-y: clamp(24px, 4vh, 64px);
+  --section-pad-x: clamp(20px, 6vw, 88px);
+  --text-dark: #0f172a;
+  --text-muted: #475569;
+  --header-height: 72px;
+
+  color: var(--text-dark);
+  background-color: var(--section-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--section-bg);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  width: 100%;
+  min-height: 100vh;
+  padding: var(--section-pad-y) var(--section-pad-x);
+  background: var(--section-bg);
+  scroll-margin-top: var(--header-height);
+}
